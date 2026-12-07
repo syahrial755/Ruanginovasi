@@ -155,18 +155,6 @@ Buka **http://127.0.0.1:8000** 🎉
 
 ---
 
-## 🔑 Akun Awal
-
-| Peran | Email | Kata sandi |
-|---|---|---|
-| Admin | `admin@ruanginovasi.test` | `Admin12345` |
-
-> ⚠️ Akun ini **hanya untuk pengembangan lokal**. Segera ganti kata sandi lewat halaman profil, dan jangan gunakan kredensial ini di produksi.
-
-Member mendaftar sendiri lewat halaman registrasi.
-
----
-
 ## 📁 Struktur Proyek
 
 ```
